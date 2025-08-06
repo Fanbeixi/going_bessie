@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>狗狗展示 - 狗瘾 going</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">狗瘾 going</div>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="dogs.html">狗狗展示</a></li>
+                <li><a href="contact.html">联系我们</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="filter-section">
+            <h2>筛选你喜欢的狗狗</h2>
+            <form id="filterForm">
+                <label>毛发类型：
+                    <select name="fur" id="fur">
+                        <option value="">全部</option>
+                        <option value="长毛">长毛</option>
+                        <option value="短毛">短毛</option>
+                    </select>
+                </label>
+                <label>体型：
+                    <select name="size" id="size">
+                        <option value="">全部</option>
+                        <option value="小型犬">小型犬</option>
+                        <option value="中型犬">中型犬</option>
+                    </select>
+                </label>
+                <label>价格区间：
+                    <select name="price" id="price">
+                        <option value="">全部</option>
+                        <option value="0-2000">0-2000元</option>
+                        <option value="2001-5000">2001-5000元</option>
+                        <option value="5001-10000">5001-10000元</option>
+                    </select>
+                </label>
+                <button type="submit">筛选</button>
+            </form>
+        </section>
+        <section class="dogs-list" id="dogsList">
+            <!-- 狗狗信息将由JS动态插入 -->
+        </section>
+    </main>
+    <footer>
+        <p>© 2024 狗瘾 going</p>
+    </footer>
+    <script src="dogs.js"></script>
+</body>
+</html>
